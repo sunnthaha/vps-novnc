@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://moral-actions-quality-participant.trycloudflare.com/vnc.html
+URL       : https://welfare-setup-handle-inspections.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-04 18:51:44
+Created   : 2026-12-05 02:22:30
 =======================================================
